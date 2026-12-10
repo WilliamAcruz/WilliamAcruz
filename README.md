@@ -28,6 +28,6 @@ Consultoria WMS, Manhattan Active WM, SAP, Análise de Negócios, Logística e S
 
 ## Projetos
 
-- [warehouse-intelligence](https://github.com/WilliamAcruz/warehouse-intelligence): painel em Streamlit (Python, Pandas, Plotly, SQL) com produtividade, atingimento do plano, retrabalho e triagem de gargalos — dados sintéticos.
+- [warehouse-intelligence](https://github.com/WilliamAcruz/warehouse-intelligence): painel em Streamlit (Python, Pandas, Plotly, SQL) com produtividade, atingimento do plano, retrabalho e triagem de gargalos — dados sintéticos. Testar online: https://cb4vxf3mrds54djqsrdul3.streamlit.app/
 - [projetos-logistica-dados](https://github.com/WilliamAcruz/projetos-logistica-dados): simulador de OTIF, conferência por ASN e investigação de incidentes no WMS — testar online: https://williamacruz.github.io/projetos-logistica-dados/
 - [portfolio-william-cruz](https://github.com/WilliamAcruz/portfolio-william-cruz): portfólio profissional completo.
